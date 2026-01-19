@@ -1,0 +1,17 @@
+# Java compilation
+*.class
+*.log
+*.ctxt
+.mtj.tmp/
+
+# IDE specific (Eclipse, IntelliJ, VS Code)
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
